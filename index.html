@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="theme-color" content="#101b2c"/>
+<meta name="description" content="Spravodlivá Odmena – päť miestností, pätnásť výziev a päť zámkov."/>
+<title>SPRAVODLIVÁ ODMENA | HR Escape Room</title>
+<style>:root{--accent:#ed3c84;--accent-rgb:237,60,132;--ink:#131f31;--bg:#090f1a;--steel:#8793a7;--glass:#192536;--line:#304055;--ok:#75e3b1;--bad:#ff9b9b}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(circle at 85% -10%,rgba(var(--accent-rgb),.24),transparent 42%),linear-gradient(145deg,#0b1423 0%,#101b2c 60%,#070d17 100%);color:#eaf1f8;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.55}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.42;cursor:not-allowed}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #fff;outline-offset:3px}a{color:inherit}.hide{display:none!important}.site-nav{position:sticky;z-index:20;top:0;background:#0d1624ef;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff19}.nav-inner{max-width:1220px;margin:auto;padding:15px 26px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-family:Georgia,serif;font-size:22px;font-weight:bold;white-space:nowrap;letter-spacing:.03em}.brand em{color:var(--accent);font-style:normal}.nav-tag{font-size:11px;font-weight:800;letter-spacing:.17em;text-transform:uppercase;color:#b5c3d5}.backlink{font-size:13px;text-decoration:none;color:#b5c3d5;border:1px solid #ffffff28;border-radius:20px;padding:8px 13px}.backlink:hover{border-color:var(--accent);color:white}.main{max-width:1180px;margin:auto;padding:34px 22px 60px}.card{background:linear-gradient(140deg,#1b2939,#142131);border:1px solid #344455;border-radius:23px;padding:28px;box-shadow:0 20px 70px #00000028}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#ffb5d1;font-size:12px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}.hero{position:relative;overflow:hidden;padding:clamp(28px,5vw,56px);background:linear-gradient(112deg,#1b293e,#24273c 68%,#1d2132)}.hero:after{content:'';position:absolute;right:-12%;top:-90px;width:460px;height:460px;border:1px solid rgba(var(--accent-rgb),.26);border-radius:50%;box-shadow:0 0 0 45px rgba(var(--accent-rgb),.045),0 0 0 95px rgba(var(--accent-rgb),.035);pointer-events:none}.hero>*{position:relative;z-index:1}.hero h1{font-family:Georgia,serif;font-size:clamp(42px,6.3vw,72px);line-height:1.05;letter-spacing:-.03em;margin:19px 0 15px;max-width:750px}.hero h1 strong{color:var(--accent)}.hero p{max-width:750px;color:#d4deeb;font-size:17px}.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:27px}.meta span{border:1px solid #ffffff32;background:#ffffff0b;padding:8px 12px;border-radius:99px;color:#dce7f3;font-weight:700;font-size:13px}.intro-grid{margin-top:22px;display:grid;grid-template-columns:1.1fr .9fr;gap:22px}.intro-grid .card h2,.game-side h3{margin:0 0 10px;font-family:Georgia,serif;font-size:25px}.field{display:block;color:#d9e3ed;font-size:14px;font-weight:700;margin:17px 0 5px}.text-field{width:100%;margin-top:6px;border-radius:12px;border:1px solid #506079;background:#0f1b29;color:#fff;padding:13px 15px;min-height:48px}.text-field::placeholder{color:#7d91a8}textarea.text-field{min-height:105px;resize:vertical}.btn{border:none;border-radius:12px;background:var(--accent);color:#fff;font-weight:850;font-size:15px;padding:13px 21px;display:inline-flex;align-items:center;gap:9px;justify-content:center;transition:filter .15s,transform .15s}.btn:hover:not(:disabled){filter:brightness(1.12);transform:translateY(-1px)}.btn-secondary{background:#263b51;color:#e3edf6;border:1px solid #53667c}.btn-outline{background:transparent;border:1px solid #53667c;color:#e4edf7}.btn-small{font-size:13px;padding:9px 13px}.btn-wide{width:100%;margin-top:13px}.warning{background:#47351e4d;border:1px solid #956d3f;color:#f5dcad;padding:12px 15px;border-radius:13px;font-size:13px;margin-top:16px}.callout{border-left:4px solid var(--accent);background:#ffffff0a;padding:17px 18px;border-radius:0 11px 11px 0;color:#d5e0ec}.checklist{margin:13px 0;padding-left:22px}.checklist li{margin:9px 0;color:#c2d0df}.game-layout{display:grid;grid-template-columns:minmax(0,1fr) 295px;gap:20px}.top-stats{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap;margin-bottom:14px}.chip{display:inline-block;padding:6px 12px;font-size:12px;font-weight:900;border-radius:90px;background:#ffffff12;border:1px solid #ffffff24;color:#c6d6e5}.clock{font-variant-numeric:tabular-nums;color:#c4d2e0;font-weight:800}.progress-track{height:9px;border-radius:20px;background:#2c3b4e;overflow:hidden;margin:12px 0 22px}.progress-track>div{height:100%;background:linear-gradient(90deg,var(--accent),#ffb1d0);transition:width .25s}.room-header h2{font:700 clamp(25px,3.8vw,40px) Georgia,serif;margin:3px 0 5px}.room-header p{margin:0 0 20px;color:#bdcddd}.scene{position:relative;overflow:hidden;height:440px;border-radius:19px;border:1px solid #77859d5c;background:linear-gradient(180deg,#1e3a58 0 60%,#28304a 60% 100%);isolation:isolate}.scene:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent 0 14%,#ffffff04 14% 15%,transparent 15% 29%,#ffffff04 29% 30%,transparent 30% 44%,#ffffff04 44% 45%,transparent 45% 59%,#ffffff04 59% 60%,transparent 60% 74%,#ffffff04 74% 75%,transparent 75%),radial-gradient(circle at 40% -50%,#ecf8ff70,transparent 42%);z-index:-1}.scene:after{content:'';position:absolute;inset:auto 0 0;height:130px;background:repeating-linear-gradient(45deg,#26354f 0 28px,#2c3c58 28px 30px);clip-path:polygon(0 6%,100% 6%,100% 100%,0 100%);z-index:-1}.room-art{position:absolute;left:30px;top:28px;color:#fff9;font-size:12px;font-weight:900;letter-spacing:.12em}.door{position:absolute;right:5%;top:65px;width:18%;height:265px;border:9px solid #8a9db0;border-bottom:0;border-radius:80px 80px 0 0;background:linear-gradient(135deg,#102337,#32445b);box-shadow:0 15px 0 #111b29,inset 0 0 0 5px #0e1a2a}.door:after{content:'●';position:absolute;right:11px;top:155px;color:#ffdc91;font-size:23px}.floor-light{position:absolute;left:5%;bottom:58px;width:65%;height:50px;background:#16294180;filter:blur(17px)}.object-grid{position:absolute;top:135px;left:5%;width:73%;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.object{min-height:137px;padding:14px 10px;border:1px solid #ffffff65;border-radius:16px;background:#0b1c34d9;color:#fff;box-shadow:0 14px 23px #0005;text-align:center;transition:transform .15s,background .15s;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}.object:hover{transform:translateY(-6px);background:#273c5a}.object.done{background:#1b6557e6;border-color:#79dabb}.object .obj-ico{font-size:43px;line-height:1.3}.object .obj-name{font-weight:750;font-size:13px;line-height:1.3}.object .obj-status{font-size:12px;color:#ffc6da}.lockbar{margin-top:18px;border-radius:16px;border:1px solid #53667a;background:#0d1928;padding:22px}.lockbar h3{font-family:Georgia,serif;margin:0 0 6px;font-size:23px}.lockbar p{margin:0 0 13px;color:#aabdd0;font-size:13px}.digits{display:flex;gap:8px;margin:12px 0}.digit{min-width:45px;padding:7px 12px;border:1px solid #5d7087;background:#1f344e;color:#ffe0a6;font-weight:900;font-size:23px;text-align:center;border-radius:10px}.lock-line{display:flex;gap:11px;align-items:center;flex-wrap:wrap}.lock-input{width:170px!important;text-align:center;letter-spacing:.35em;font-size:22px!important;font-weight:900!important;margin:0!important}.feedback-line{font-weight:750;color:#c2d0dc;margin-top:12px}.side-grid{display:grid;gap:16px}.side-grid h3{font-size:20px;margin-top:0}.side-grid p{margin:0 0 12px;color:#c0ccda;font-size:14px}.score-big{font:700 49px Georgia,serif;color:#fff;margin:3px 0}.score-big em{font-size:20px;color:var(--accent);font-style:normal}.room-steps{display:grid;gap:8px}.room-step{display:flex;align-items:center;gap:9px;padding:9px 10px;border:1px solid #40516a;border-radius:11px;color:#bfcfe0;font-size:13px}.room-step.active{border-color:var(--accent);background:rgba(var(--accent-rgb),.13);color:white}.room-step.done{border-color:#377f66;color:#86eac1}.modal-back{position:fixed;inset:0;z-index:50;background:#030913d9;backdrop-filter:blur(7px);display:grid;place-items:center;padding:15px}.modal{width:min(760px,100%);max-height:94vh;overflow-y:auto;border-radius:22px;border:1px solid #617089;background:linear-gradient(135deg,#202f43,#142233);padding:30px;box-shadow:0 25px 100px #000a}.modal-head{display:flex;justify-content:space-between;gap:20px;align-items:start}.modal-head .btn{flex-shrink:0}.modal h2{font:700 31px Georgia,serif;margin:9px 0 7px}.modal .context{color:#cbd9e7;font-size:16px;line-height:1.7;border-left:3px solid var(--accent);padding:12px 18px;margin:20px 0;background:#ffffff0c}.task-label{font-size:13px;letter-spacing:.1em;color:#ffbad1;text-transform:uppercase;font-weight:900}.task-tip{color:#94a9be;font-size:13px;margin:12px 0}.options{display:grid;gap:9px;margin:18px 0}.option{display:flex;align-items:center;gap:12px;border:1px solid #526780;padding:13px 14px;border-radius:12px;background:#101d2d;cursor:pointer;text-align:left;color:#e8f0f8}.option:hover{border-color:#c39cae}.option.selected{border:2px solid var(--accent);background:#4b2743}.letter{height:27px;min-width:27px;display:grid;place-items:center;background:#40546d;border-radius:7px;color:white;font-size:13px;font-weight:bold}.option input{accent-color:var(--accent)}.options .option input{width:17px;height:17px;flex-shrink:0}.pair-row{display:flex;align-items:center;justify-content:space-between;gap:18px;border:1px solid #4e6078;background:#101d2d;padding:11px 13px;margin:9px 0;border-radius:11px}.pair-row span{flex:1}.pair-row select{max-width:45%;background:#21344d;color:white;border:1px solid #66809a;border-radius:10px;padding:10px}.order-row{display:flex;gap:13px;align-items:center;border:1px solid #54667d;background:#101d2d;padding:10px 12px;margin:8px 0;border-radius:11px}.order-row span{flex:1}.order-n{border-radius:7px;background:#455871;padding:5px 10px;font-weight:900}.order-arrow{border:1px solid #637992;background:#30445b;border-radius:7px;padding:5px 9px;color:#eaf5ff}.answer-reveal{margin:15px 0;padding:16px;border:1px solid #537d69;border-radius:12px;background:#143f36;color:#dff8ef}.answer-reveal.wrong{border-color:#957c55;background:#483a26;color:#f7eaca}.answer-reveal strong{display:block;margin-bottom:6px}.answer-reveal p{margin:4px 0;line-height:1.6}.modal-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.finish-head{background:linear-gradient(120deg,#163d38,#17344c);padding:38px;border-radius:20px;border:1px solid #438673}.finish-head h1{font:700 clamp(35px,5vw,58px) Georgia,serif;margin:6px 0}.finish-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}.summary-table{width:100%;border-collapse:collapse;font-size:14px}.summary-table td{padding:10px 8px;border-bottom:1px solid #40516c}.summary-table td:last-child{text-align:right;font-weight:750}.footer{color:#8ea0b5;font-size:12px;text-align:center;margin:34px auto;max-width:860px}.errorbox{color:#ffe8b7;background:#493a22;border:1px solid #926c34;border-radius:11px;padding:12px;margin-top:12px}.results-status{font-size:13px;color:#c0cfde}.smallprint{color:#92a3b7;font-size:13px}.divider{height:1px;background:#ffffff1a;margin:15px 0}@media(max-width:900px){.intro-grid,.game-layout,.finish-grid{grid-template-columns:1fr}.side-grid{grid-template-columns:repeat(2,1fr)}.object-grid{width:84%}.door{right:1%;width:14%}.scene{height:410px}}@media(max-width:590px){.nav-inner{padding:12px 14px}.nav-tag{display:none}.brand{font-size:17px}.main{padding:18px 12px 35px}.card,.modal{padding:18px}.hero{padding:24px}.scene{height:540px}.object-grid{left:5%;top:105px;grid-template-columns:1fr;width:72%;gap:9px}.object{min-height:108px;flex-direction:row;justify-content:start;padding:9px 12px;text-align:left}.object .obj-ico{font-size:29px}.object .obj-name{font-size:13px}.door{top:150px;height:310px;right:1%;width:23%}.room-art{font-size:10px}.side-grid{grid-template-columns:1fr}.pair-row{display:block}.pair-row select{max-width:100%;width:100%;margin-top:9px}.lock-line .btn{width:100%}.lock-input{width:100%!important}.modal h2{font-size:25px}}
+
+.tiny-brand{font-family:Inter,system-ui,sans-serif;font-size:12px;opacity:.65;font-weight:650}.story{font-size:17px;color:#cbd9e8;line-height:1.75}.blank{color:#8794a8}.modal-back{overscroll-behavior:contain}.option{min-height:54px}.order-row .order-arrow:disabled{opacity:.15}.finish-head{background:linear-gradient(120deg,#143f3c,#17344c)}.finish-head p{max-width:760px;font-size:18px;color:#d4ede6}.callout strong{color:#fff}.hero h1{max-width:none}.hero h1 strong{color:#ffb8d5}.backlink{background:none}.object{cursor:pointer}.results-status{line-height:1.6}.card h2{font-family:Georgia,serif}.footer{line-height:1.6}.site-nav{position:relative}@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body style="--accent:#268e9e;--accent-rgb:38,142,158">
+<div id="app"></div>
+<script>
+window.ESCAPE_SHEETS_URL="https://script.google.com/macros/s/AKfycbyKHL9LeAJZP9-CQqYCYmk3fW_5n5c5MVdKkn3oJ62DKrctzlcxnfp7clEPX9DjIPAn/exec";
+window.GAME_DATA = {
+  "id": "spravodliva_odmena",
+  "title": "SPRAVODLIVÁ ODMENA",
+  "subtitle": "Hodnotenie výkonu a odmeňovanie",
+  "location": "HOTEL GRAND · Audit spravodlivosti",
+  "theme": "#268e9e",
+  "minutes": "45–55",
+  "story": "V hoteli GRAND sa šíri nespokojnosť: odmeny vraj nezodpovedajú výkonu a hodnotiace rozhovory sú nejasné. Pred zasadnutím vedenia treba preveriť päť trezorov s údajmi a obnoviť dôveru zamestnancov.",
+  "rooms": [
+    {
+      "name": "Archív kritérií",
+      "scene": "ČO VLASTNE HODNOTÍME?",
+      "story": "Nájdené formuláre miešajú výsledky, správanie a osobné dojmy.",
+      "emoji": "📈",
+      "tasks": [
+        {
+          "type": "choice",
+          "label": "Správne hodnotiace kritérium",
+          "context": "Hotel chce hodnotiť recepčného. Ktoré kritérium je najvhodnejšie?",
+          "options": [
+            "Sympatickosť podľa vedúceho",
+            "Presnosť rezervácií a kvalita komunikácie podľa známych štandardov",
+            "Obľúbená farba",
+            "Dĺžka rozhovoru pri káve"
+          ],
+          "correct": 1,
+          "why": "Výkon treba hodnotiť podľa vecných kritérií odvodených od pracovnej pozície.",
+          "digit": "8",
+          "tip": "Vyber rozhodnutie, ktoré najviac zodpovedá danej situácii."
+        },
+        {
+          "type": "match",
+          "label": "Kritériá pozícií",
+          "context": "Priraď ukazovateľ k pracovnému miestu.",
+          "items": [
+            "Presnosť zadávania rezervácií",
+            "Kvalita pripravených izieb",
+            "Dodržanie štandardu obsluhy"
+          ],
+          "options": [
+            "Čašník",
+            "Recepčný",
+            "Chyžná"
+          ],
+          "correct": [
+            1,
+            2,
+            0
+          ],
+          "why": "Ukazovatele sa musia líšiť podľa skutočnej náplne pracovného miesta.",
+          "digit": "2",
+          "tip": "Ku každému prípadu priraď najvhodnejšiu možnosť."
+        },
+        {
+          "type": "multi",
+          "label": "Účely hodnotenia",
+          "context": "Ktoré ciele môže plniť hodnotenie výkonu?",
+          "options": [
+            "Spätná väzba o pracovnom výkone",
+            "Identifikácia potrieb rozvoja",
+            "Podklad pre spravodlivé odmeňovanie",
+            "Automatické potrestanie každého zamestnanca"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "why": "Hodnotenie má hodnotiacu aj rozvojovú funkciu a nemá byť len sankciou.",
+          "digit": "5",
+          "tip": "Vyber všetky správne možnosti. Nesprávna možnosť znehodnotí celú odpoveď."
+        }
+      ]
+    },
+    {
+      "name": "Slepé miesta hodnotiteľa",
+      "scene": "KEĎ DOJEM NARUŠÍ SPRAVODLIVOSŤ",
+      "story": "Odhalili sa skreslenia pri hodnotení.",
+      "emoji": "🧠",
+      "tasks": [
+        {
+          "type": "choice",
+          "label": "Jeden incident",
+          "context": "Vedúci hodnotí čašníka celý rok negatívne len pre chybu z minulého týždňa. Aký je problém?",
+          "options": [
+            "Vyvážené hodnotenie",
+            "Neprimerané zovšeobecnenie nedávnej udalosti",
+            "Jasné kritériá",
+            "Meranie kvality"
+          ],
+          "correct": 1,
+          "why": "Nedávny incident nemá nahradiť hodnotenie výkonu za celé obdobie.",
+          "digit": "1",
+          "tip": "Vyber rozhodnutie, ktoré najviac zodpovedá danej situácii."
+        },
+        {
+          "type": "match",
+          "label": "Kto potrebuje čo?",
+          "context": "Priraď situáciu k správnemu nápravnému postupu.",
+          "items": [
+            "Hodnotiteľ uprednostňuje sympatických ľudí",
+            "Nikto nevie, čo znamená „výborný výkon“",
+            "Hodnotenie prebehlo bez rozhovoru"
+          ],
+          "options": [
+            "Umožniť vecnú spätnú väzbu",
+            "Zadefinovať pozorovateľné kritériá",
+            "Kalibrácia hodnotiteľov a dôkazy"
+          ],
+          "correct": [
+            2,
+            1,
+            0
+          ],
+          "why": "Treba spájať jasné kritériá, konzistentnosť a spätnú väzbu.",
+          "digit": "6",
+          "tip": "Ku každému prípadu priraď najvhodnejšiu možnosť."
+        },
+        {
+          "type": "multi",
+          "label": "Zvýšenie objektivity",
+          "context": "Čo znižuje subjektivitu hodnotenia?",
+          "options": [
+            "Záznamy o pracovnom výkone",
+            "Vopred oznámené kritériá",
+            "Možnosť zamestnanca vyjadriť sa",
+            "Súdenie podľa dojmu bez príkladov"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "why": "Overiteľné podklady a otvorená komunikácia pomáhajú predchádzať nespravodlivosti.",
+          "digit": "9",
+          "tip": "Vyber všetky správne možnosti. Nesprávna možnosť znehodnotí celú odpoveď."
+        }
+      ]
+    },
+    {
+      "name": "Rozhovor so zamestnancom",
+      "scene": "HOVORTE KONKRÉTNE",
+      "story": "V archíve je zápis z neúspešného hodnotiaceho rozhovoru.",
+      "emoji": "🗣️",
+      "tasks": [
+        {
+          "type": "order",
+          "label": "Štruktúra rozhovoru",
+          "context": "Zoraď prirodzený priebeh hodnotiaceho rozhovoru.",
+          "items": [
+            "Dohodnúť ďalšie ciele a podporu",
+            "Uviesť konkrétne výsledky a silné stránky",
+            "Umožniť zamestnancovi vlastné vyjadrenie",
+            "Na úvod vysvetliť účel stretnutia"
+          ],
+          "correct": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "why": "Rozhovor má objasniť ciele, diskutovať podklady, počuť zamestnanca a nastaviť ďalšie kroky.",
+          "digit": "4",
+          "tip": "Zoraď kroky od prvého po posledný pomocou šípok."
+        },
+        {
+          "type": "choice",
+          "label": "Konkrétna spätná väzba",
+          "context": "Ktorá formulácia je najlepšia?",
+          "options": [
+            "„Si neschopný.“",
+            "„V piatich rezerváciách chýbala poznámka o alergii; poďme prejsť postup.“",
+            "„Všetci o tebe hovoria.“",
+            "„Mne sa nepozdávaš.“"
+          ],
+          "correct": 1,
+          "why": "Spätná väzba má byť konkrétna, vecná a orientovaná na riešenie.",
+          "digit": "7",
+          "tip": "Vyber rozhodnutie, ktoré najviac zodpovedá danej situácii."
+        },
+        {
+          "type": "text",
+          "label": "Spoločný cieľ",
+          "context": "Ako sa nazývajú konkrétne a merateľné ukazovatele, podľa ktorých sledujeme splnenie pracovných cieľov? Môžeš napísať aj skratku.",
+          "accept": [
+            "kpi",
+            "klucove ukazovatele vykonnosti",
+            "ukazovatele vykonnosti"
+          ],
+          "why": "KPI slúžia na presnejšie vyhodnocovanie definovaného výkonu.",
+          "digit": "0",
+          "tip": "Stačí krátke pomenovanie pojmu alebo opatrenia."
+        }
+      ]
+    },
+    {
+      "name": "Mzdový trezor",
+      "scene": "VÝPLATA NIE JE LEN POCIT",
+      "story": "Na stole sú základné mzdy, prémie a pravidlá ich priznávania.",
+      "emoji": "💶",
+      "tasks": [
+        {
+          "type": "number",
+          "label": "Výpočet modelovej odmeny",
+          "context": "Modelový príklad: základná mesačná mzda je 1 050 €, výkonová prémia 120 € a jednorazová odmena 80 €. Koľko tvorí ich súčet v eurách (bez ďalších zložiek)?",
+          "correct": 1250,
+          "why": "1 050 + 120 + 80 = 1 250 €. Ide o zjednodušený model, nie výpočet čistej mzdy.",
+          "digit": "3",
+          "tip": "Zadaj iba číslo bez jednotky."
+        },
+        {
+          "type": "match",
+          "label": "Druhy odmeňovania",
+          "context": "Priraď príklad k typu odmeny.",
+          "items": [
+            "Pravidelná dohodnutá mzda za prácu",
+            "Prémia za splnenie vopred určených cieľov",
+            "Verejné uznanie a pochvala vedúceho"
+          ],
+          "options": [
+            "Nefinančné uznanie",
+            "Základná mzda",
+            "Výkonová prémia"
+          ],
+          "correct": [
+            1,
+            2,
+            0
+          ],
+          "why": "Odmeňovanie zahŕňa základnú a variabilnú finančnú aj nefinančnú zložku.",
+          "digit": "8",
+          "tip": "Ku každému prípadu priraď najvhodnejšiu možnosť."
+        },
+        {
+          "type": "choice",
+          "label": "Pravidlá prémií",
+          "context": "Kedy sa rozhodovanie o prémiách najlepšie vníma ako spravodlivé?",
+          "options": [
+            "Keď sú kritériá jasné vopred a viazané na výkon",
+            "Keď sa kritériá menia po výsledkoch",
+            "Keď sú odmeny tajne určené podľa sympatií",
+            "Keď neexistujú žiadne záznamy"
+          ],
+          "correct": 0,
+          "why": "Zrozumiteľné a konzistentné kritériá zvyšujú transparentnosť odmeňovania.",
+          "digit": "1",
+          "tip": "Vyber rozhodnutie, ktoré najviac zodpovedá danej situácii."
+        }
+      ]
+    },
+    {
+      "name": "Komisia dôvery",
+      "scene": "OBNOVTE DÔVERU TÍMU",
+      "story": "Riaditeľstvo sa musí rozhodnúť, ako spojiť výkon, rozvoj a mzdu.",
+      "emoji": "⚖️",
+      "tasks": [
+        {
+          "type": "multi",
+          "label": "Férový systém",
+          "context": "Ktoré prvky patria do funkčného prepojenia hodnotenia a odmeňovania?",
+          "options": [
+            "Kritériá súvisia s pracovnou pozíciou",
+            "Výsledky sú vysvetlené a zdokumentované",
+            "Zamestnanec má možnosť diskutovať",
+            "Odmietnuť zamestnancom akúkoľvek spätnú väzbu"
+          ],
+          "correct": [
+            0,
+            1,
+            2
+          ],
+          "why": "Odmeňovanie by malo vychádzať z relevantných výsledkov a otvorenej komunikácie.",
+          "digit": "6",
+          "tip": "Vyber všetky správne možnosti. Nesprávna možnosť znehodnotí celú odpoveď."
+        },
+        {
+          "type": "number",
+          "label": "Rozpočtové rozhodnutie",
+          "context": "Hotel má na štyri mimoriadne odmeny po 75 €. Aký je celkový objem týchto odmien v eurách?",
+          "correct": 300,
+          "why": "4 × 75 = 300 €.",
+          "digit": "2",
+          "tip": "Zadaj iba číslo bez jednotky."
+        },
+        {
+          "type": "choice",
+          "label": "Dva rozdielne výkony",
+          "context": "Dvaja zamestnanci majú rovnaký názov pozície, ale odlišné výsledky podľa vopred známych kritérií. Čo urobiť?",
+          "options": [
+            "Vždy dať rovnakú prémiu bez ohľadu na pravidlá",
+            "Uplatniť vopred dohodnuté objektívne kritériá a rozhodnutie vysvetliť",
+            "Odmeniť sympatickejšieho",
+            "Zrušiť hodnotenie"
+          ],
+          "correct": 1,
+          "why": "Rozhodnutie musí byť odôvodniteľné, konzistentné a v súlade s dohodnutým systémom.",
+          "digit": "9",
+          "tip": "Vyber rozhodnutie, ktoré najviac zodpovedá danej situácii."
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script>(() => {
+  'use strict';
+  const game = window.GAME_DATA;
+  if (!game || !Array.isArray(game.rooms) || game.rooms.length !== 5) {
+    document.body.innerHTML = '<p>Chyba: nepodarilo sa načítať hru.</p>';
+    return;
+  }
+  const SHEETS_URL = window.ESCAPE_SHEETS_URL || '';
+  const storageKey = 'rlz-escape-' + game.id + '-v2';
+  const $ = id => document.getElementById(id);
+  const esc = val => String(val ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  const norm = val => String(val ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase().replace(/\s+/g,' ');
+  const tasksCount = game.rooms.reduce((n,r)=>n+r.tasks.length,0);
+  const countSolved = () => state.solved.filter(a=>a).length;
+  const fresh = () => ({team:'',members:'',startedAt:0,room:0,solved:Array(tasksCount).fill(false),hints:[],fails:{},points:{},codes:[],score:0,finishedAt:0});
+  let state = fresh();
+  try {const saved=JSON.parse(localStorage.getItem(storageKey)||'null'); if(saved && Array.isArray(saved.solved) && saved.solved.length===tasksCount) state={...fresh(),...saved};} catch(e){}
+  let activeTask=-1;
+  let orderState=[];
+  let attemptDone=false;
+  const taskPos = (room,t) => game.rooms.slice(0,room).reduce((a,r)=>a+r.tasks.length,0)+t;
+  const taskByPos = (pos) => {let index=pos;for(let r=0;r<game.rooms.length;r++){if(index<game.rooms[r].tasks.length)return {task:game.rooms[r].tasks[index],room:r,taskIndex:index};index-=game.rooms[r].tasks.length;}return null;};
+  const save = () => {try{localStorage.setItem(storageKey,JSON.stringify(state));}catch(e){}};
+  const timeStr = secs => String(Math.floor(secs/60)).padStart(2,'0')+':'+String(secs%60).padStart(2,'0');
+  const duration = () => state.startedAt ? Math.max(0,Math.floor(((state.finishedAt||Date.now())-state.startedAt)/1000)) : 0;
+  const setStatus = (id,message,bad=false) => {const e=$(id);if(!e)return;e.textContent=message;e.classList.toggle('errorbox',!!bad);};
+  const safeHTML = (html) => { $('app').innerHTML=html; };
+  function header(){return `<header class="site-nav"><div class="nav-inner"><div class="brand">HOTEL <em>GRAND</em></div><div class="nav-tag">${esc(game.title)}</div><button type="button" class="backlink" id="resetBtn">Nová hra</button></div></header>`;}
+  function footer(){return '';}
+  function attachHeader(){const b=$('resetBtn');if(b)b.addEventListener('click',()=>{if(confirm('Začať misiu úplne odznova? Doterajší postup na tomto zariadení sa vymaže.')){state=fresh();save();render();}});}
+  function render(){if(!state.startedAt)renderIntro();else if(state.finishedAt)renderFinish();else renderGame();}
+  function renderIntro(){
+    const resumed=!!state.startedAt;
+    safeHTML(`${header()}<main class="main"><section class="card hero"><span class="eyebrow">◉ ${esc(game.location)}</span><h1>${esc(game.title)}</h1><p>${esc(game.subtitle)}</p><div class="meta"><span>🏛️ 5 miestností</span><span>🧩 ${tasksCount} úloh</span><span>⏱️ Približne ${esc(game.minutes)} min</span></div></section><div class="intro-grid"><section class="card"><span class="eyebrow">PREDTÝM, NEŽ VSTÚPITE</span><h2>Váš príbeh</h2><p class="story">${esc(game.story)}</p><div class="callout"><strong>Princíp hry:</strong> V každej miestnosti sú tri úlohy. Za správne vyriešenie získate číslicu do trojmiestneho kódu. Zadajte kód, odomknite dvere a pokračujte. Body získate za presnosť a za otvorené miestnosti.</div></section><section class="card"><h2>Vytvorte tím</h2><label class="field" for="teamName">Názov tímu *</label><input id="teamName" class="text-field" maxlength="65" placeholder="Napr. Hoteloví detektívi" autocomplete="off"/><label class="field" for="teamMembers">Mená členov (nepovinné)</label><textarea class="text-field" id="teamMembers" maxlength="300" placeholder="Meno a priezvisko členov tímu"></textarea><button class="btn btn-wide" id="startBtn">Vstúpiť do escape roomu →</button><div id="startStatus" role="status" class="results-status"></div></section></div>${footer()}</main>`);
+    attachHeader();$('startBtn').addEventListener('click',()=>{const name=$('teamName').value.trim();if(!name){setStatus('startStatus','Zadajte názov tímu.',true);$('teamName').focus();return;}state=fresh();state.team=name;state.members=$('teamMembers').value.trim();state.startedAt=Date.now();save();render();});
+  }
+  function renderGame(){
+    const room=game.rooms[state.room];const solved=room.tasks.map((t,i)=>state.solved[taskPos(state.room,i)]);
+    const finishedAll=solved.every(Boolean);
+    const completedRooms=state.codes.length;
+    const currentCode=room.tasks.map((t,i)=>solved[i]?`<span class="digit">${esc(t.digit)}</span>`:`<span class="digit blank">?</span>`).join('');
+    safeHTML(`${header()}<main class="main"><div class="top-stats"><span class="chip">📍 MIESTNOSŤ ${state.room+1} / 5</span><span class="chip">⭐ BODY: <span id="scoreTop">${state.score}</span></span><span class="chip">⏱️ ČAS: <span id="clockTop">${timeStr(duration())}</span></span></div><div class="progress-track" aria-label="Postup hrou"><div style="width:${100*countSolved()/tasksCount}%"></div></div><div class="game-layout"><section class="card"><div class="room-header"><span class="eyebrow">${esc(room.scene)}</span><h2>${esc(room.name)}</h2><p>${esc(room.story)}</p></div><div class="scene" aria-label="Interaktívna miestnosť"><div class="room-art">HOTEL GRAND · OBJEKTY NA PRESKÚMANIE</div><div class="floor-light"></div><div class="door"></div><div class="object-grid">${room.tasks.map((t,i)=>`<button class="object ${solved[i]?'done':''}" type="button" data-task="${i}" aria-label="Úloha ${i+1}: ${esc(t.label)}"><span class="obj-ico">${['🗂️','🧠','🔒'][i]}</span><span class="obj-name">${esc(t.label)}</span><span class="obj-status">${solved[i]?'✓ Vyriešené':'Klikni a preskúmaj'}</span></button>`).join('')}</div></div><div class="lockbar"><h3>🔐 Kód k dverám</h3><p>Vyriešte všetky tri úlohy, potom zadajte získané číslice <strong>v poradí zľava doprava</strong>.</p><div class="digits">${currentCode}</div><div class="lock-line"><input id="codeInput" class="text-field lock-input" type="text" inputmode="numeric" maxlength="3" pattern="[0-9]{3}" aria-label="Trojmiestny kód" placeholder="···" ${!finishedAll?'disabled':''} /><button id="unlockBtn" class="btn" type="button" ${!finishedAll?'disabled':''}>Odomknúť dvere →</button></div><p id="codeStatus" class="feedback-line" role="status">${finishedAll?'Máte všetky číslice. Zadajte kód.':'Zatiaľ potrebujete vyriešiť '+(3-solved.filter(Boolean).length)+' '+(3-solved.filter(Boolean).length===1?'úlohu.':'úlohy.')}</p></div></section><aside class="side-grid"><section class="card game-side"><h3>Stav misie</h3><p>Váš tím: <strong>${esc(state.team)}</strong></p><div class="score-big">${state.score} <em>bodov</em></div><p>Vyriešené úlohy: ${countSolved()} / ${tasksCount}</p><p>Odomknuté miestnosti: ${completedRooms} / 5</p></section><section class="card game-side"><h3>Mapa úniku</h3><div class="room-steps">${game.rooms.map((r,i)=>`<div class="room-step ${i<completedRooms?'done':i===state.room?'active':''}"><span>${i<completedRooms?'✓':i===state.room?'◉':'🔒'}</span><span>${esc(r.name)}</span></div>`).join('')}</div><div class="divider"></div><p>Každá vyriešená úloha: až 10 bodov. Za otvorenie miestnosti: 10 bodov. Nápoveda a nesprávne pokusy znižujú body.</p></section></aside></div>${footer()}</main><div id="modalRoot"></div>`);
+    attachHeader();
+    document.querySelectorAll('[data-task]').forEach(b=>b.addEventListener('click',()=>showTask(Number(b.dataset.task))));
+    $('unlockBtn').addEventListener('click',()=>unlockRoom());
+    $('codeInput').addEventListener('keydown',e=>{if(e.key==='Enter')unlockRoom();});
+    $('codeInput').addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'');});
+  }
+  function lockFeedback(message,err=false){setStatus('codeStatus',message,err);}
+  function unlockRoom(){const room=game.rooms[state.room];if(room.tasks.some((_,i)=>!state.solved[taskPos(state.room,i)])){lockFeedback('Najskôr vyriešte všetky tri úlohy.',true);return;}
+    const expected=room.tasks.map(t=>t.digit).join('');const got=$('codeInput').value.trim();if(got!==expected){lockFeedback('Tento kód neotvára dvere. Skontrolujte poradie získaných číslic.',true);return;}
+    state.codes.push(expected);state.score+=10;
+    if(state.room===game.rooms.length-1){state.finishedAt=Date.now();save();renderFinish();}else{state.room++;save();renderGame();window.scrollTo(0,0);} }
+  function showTask(i){const room=game.rooms[state.room];const pos=taskPos(state.room,i);const task=room.tasks[i];activeTask=pos;attemptDone=state.solved[pos];orderState=task.type==='order'?task.items.map((_,j)=>j):[];
+    const solved=state.solved[pos];
+    $('modalRoot').innerHTML=`<div class="modal-back" id="modalBack"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="taskHeading"><div class="modal-head"><div><span class="task-label">MIESTNOSŤ ${state.room+1} · ÚLOHA ${i+1}</span><h2 id="taskHeading">${esc(task.label)}</h2></div><button id="closeModal" class="btn btn-outline btn-small" aria-label="Zavrieť okno">✕</button></div><div class="context">${esc(task.context)}</div><p class="task-tip">${esc(task.tip)}</p><div id="answerArea">${solved?`<div class="answer-reveal"><strong>✓ Úloha vyriešená: číslica ${esc(task.digit)}</strong><p>${esc(task.why)}</p></div>`:answerHTML(task)}</div><div id="modalFeedback" role="status"></div><div class="modal-buttons">${solved?'':`<button id="checkBtn" type="button" class="btn">Overiť odpoveď</button><button id="hintBtn" type="button" class="btn btn-outline btn-small">💡 Nápoveda (−2 body)</button>`}<button id="modalCloseBottom" type="button" class="btn btn-secondary btn-small">${solved?'Späť do miestnosti':'Zavrieť'}</button></div></div></div>`;
+    const close=()=>{$('modalRoot').innerHTML='';activeTask=-1;renderGame();};$('closeModal').onclick=close;$('modalCloseBottom').onclick=close;$('modalBack').addEventListener('click',e=>{if(e.target.id==='modalBack')close();});
+    if(solved)return;
+    if(task.type==='order')bindOrder(task);
+    if(task.type==='choice'||task.type==='multi'){document.querySelectorAll('.option input').forEach(input=>input.addEventListener('change',refreshSelection));refreshSelection();}
+    $('checkBtn').onclick=()=>checkTask(task,pos);
+    $('hintBtn').onclick=()=>{if(state.hints.includes(pos)){setStatus('modalFeedback','Nápovedu ste už použili. '+task.tip);return;}state.hints.push(pos);save();setStatus('modalFeedback','💡 Nápoveda: '+task.tip+' (pri správnej odpovedi sa odpočíta 2 body)');$('hintBtn').disabled=true;};
+    if(state.hints.includes(pos))$('hintBtn').disabled=true;
+  }
+  function answerHTML(task){
+    if(task.type==='choice'||task.type==='multi')return `<div class="options" id="optionSet">${task.options.map((x,i)=>`<label class="option"><input type="${task.type==='choice'?'radio':'checkbox'}" name="answer" value="${i}"/><span class="letter">${'ABCD'[i]||i+1}</span><span>${esc(x)}</span></label>`).join('')}</div>`;
+    if(task.type==='match')return `<div id="matchList">${task.items.map((x,i)=>`<div class="pair-row"><span>${esc(x)}</span><select data-match="${i}" aria-label="Priradenie pre položku ${i+1}"><option value="">— Vyber —</option>${task.options.map((o,j)=>`<option value="${j}">${esc(o)}</option>`).join('')}</select></div>`).join('')}</div>`;
+    if(task.type==='order')return `<div id="orderList"></div>`;
+    if(task.type==='number')return `<label class="field" for="numericAnswer">Vaša odpoveď</label><input id="numericAnswer" class="text-field" type="number" step="any" inputmode="decimal" placeholder="Zadajte číslo"/>`;
+    if(task.type==='text')return `<label class="field" for="shortAnswer">Vaša odpoveď</label><input id="shortAnswer" class="text-field" type="text" maxlength="100" placeholder="Napíšte stručnú odpoveď"/>`;
+    return '<p>Nepodporovaný typ úlohy.</p>';
+  }
+  function refreshSelection(){document.querySelectorAll('.option').forEach(b=>b.classList.toggle('selected',b.querySelector('input').checked));}
+  function bindOrder(task){const redraw=()=>{$('orderList').innerHTML=orderState.map((original,idx)=>`<div class="order-row"><span class="order-n">${idx+1}</span><span>${esc(task.items[original])}</span><button class="order-arrow" type="button" data-up="${idx}" ${idx===0?'disabled':''} title="Posunúť vyššie">↑</button><button class="order-arrow" type="button" data-down="${idx}" ${idx===orderState.length-1?'disabled':''} title="Posunúť nižšie">↓</button></div>`).join('');document.querySelectorAll('[data-up]').forEach(b=>b.onclick=()=>{const i=+b.dataset.up;[orderState[i-1],orderState[i]]=[orderState[i],orderState[i-1]];redraw();});document.querySelectorAll('[data-down]').forEach(b=>b.onclick=()=>{const i=+b.dataset.down;[orderState[i+1],orderState[i]]=[orderState[i],orderState[i+1]];redraw();});};redraw();}
+  function readAnswer(task){
+    if(task.type==='choice'){const s=document.querySelector('input[name="answer"]:checked');return s?Number(s.value):null;}
+    if(task.type==='multi')return [...document.querySelectorAll('input[name="answer"]:checked')].map(e=>Number(e.value));
+    if(task.type==='match'){const values=[...document.querySelectorAll('[data-match]')].map(e=>e.value);return values.some(v=>v==='')?null:values.map(Number);}
+    if(task.type==='order')return orderState;
+    if(task.type==='number'){const v=$('numericAnswer').value.trim();return v===''?null:Number(v.replace(',','.'));}
+    if(task.type==='text')return $('shortAnswer').value.trim()||null;
+    return null;
+  }
+  function checkTask(task,pos){if(state.solved[pos])return;const a=readAnswer(task);if(a===null || Array.isArray(a)&&a.length===0){setStatus('modalFeedback','Najskôr vyplň odpoveď.',true);return;}
+    let good=false;
+    if(task.type==='choice'||task.type==='number')good=a===task.correct;
+    if(task.type==='multi')good=JSON.stringify([...a].sort((x,y)=>x-y))===JSON.stringify([...task.correct].sort((x,y)=>x-y));
+    if(task.type==='match'||task.type==='order')good=JSON.stringify(a)===JSON.stringify(task.correct);
+    if(task.type==='text')good=task.accept.some(s=>norm(s)===norm(a));
+    if(good){state.solved[pos]=true;const fails=state.fails[pos]||0;const points=Math.max(3,10-(state.hints.includes(pos)?2:0)-Math.min(fails,4)*2);state.points[pos]=points;state.score+=points;save();$('answerArea').innerHTML=`<div class="answer-reveal"><strong>✓ Správne! Získaná číslica: ${esc(task.digit)}</strong><p>${esc(task.why)}</p><p><strong>+${points} bodov</strong>. Získanú číslicu nájdeš aj pri dverách.</p></div>`;$('checkBtn').remove();$('hintBtn').remove();setStatus('modalFeedback','Dobre! Teraz môžeš pokračovať v miestnosti.');$('modalCloseBottom').textContent='Pokračovať →';}
+    else{state.fails[pos]=(state.fails[pos]||0)+1;save();setStatus('modalFeedback',`Zatiaľ nie. Skúste odpoveď preveriť podľa zadania. Nesprávne pokusy: ${state.fails[pos]}.`,true);}
+  }
+  function resultData(){return {gameId:game.id,gameTitle:game.title,team:state.team,members:state.members,score:state.score,maxScore:tasksCount*10+game.rooms.length*10,timeSeconds:duration(),finishedAt:new Date(state.finishedAt||Date.now()).toISOString(),roomCodes:state.codes,correctCount:countSolved(),hints:state.hints.length,failures:Object.values(state.fails).reduce((a,n)=>a+n,0),answers:Object.fromEntries(game.rooms.flatMap((r,ri)=>r.tasks.map((t,ti)=>{const pos=taskPos(ri,ti);return [`${ri+1}.${ti+1} ${t.label}`,{spravne:state.solved[pos],body:state.points[pos]||0,pokusy:state.fails[pos]||0,napoveda:state.hints.includes(pos)}]})))};}
+  function downloadJSON(){const d=resultData();const blob=new Blob([JSON.stringify(d,null,2)],{type:'application/json;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='vysledok_'+game.id+'_'+state.team.replace(/[^\p{L}\p{N}-]+/gu,'_').slice(0,30)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1200);}
+  async function sendResults(){if(!SHEETS_URL){setStatus('sendStatus','Odoslanie nie je dostupné. Uložte si výsledok do súboru.');return;}const button=$('sendBtn');button.disabled=true;const data=resultData();try{await fetch(SHEETS_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({team:`[${game.title}] ${state.team}`,answers:data})});setStatus('sendStatus','Požiadavka na odoslanie bola odoslaná. Pre istotu si výsledok môžete aj uložiť.');}catch(e){setStatus('sendStatus','Odoslanie sa nepodarilo. Uložte si výsledok do súboru.',true);button.disabled=false;}}
+  function renderFinish(){
+    safeHTML(`${header()}<main class="main"><section class="finish-head"><span class="eyebrow">✓ M I S I A   S P L N E N Á</span><h1>${esc(game.title)}</h1><p>Všetkých päť miestností je odomknutých. Výsledky sú vyhodnotené. Vedenie má podklady na spravodlivé rozhodnutie.</p></section><div class="finish-grid"><section class="card"><h2>🏆 Výsledok tímu</h2><p><strong>${esc(state.team)}</strong></p><div class="score-big">${state.score} <em>/ ${tasksCount*10+game.rooms.length*10}</em></div><p>Čas dokončenia: <strong>${timeStr(duration())}</strong></p><p>Správne vyriešené úlohy: <strong>${countSolved()} / ${tasksCount}</strong></p><p>Využité nápovedy: <strong>${state.hints.length}</strong></p></section><section class="card"><h2>📋 Odovzdajte výsledok</h2><button class="btn btn-wide" id="sendBtn">Odoslať výsledok</button><button class="btn btn-secondary btn-wide" id="downloadBtn">Uložiť výsledok</button><div class="results-status" id="sendStatus" role="status" style="margin-top:15px"></div><div class="divider"></div><h3>Kódy miestností</h3><table class="summary-table">${game.rooms.map((r,i)=>`<tr><td>${esc(r.name)}</td><td>${esc(state.codes[i]||'—')}</td></tr>`).join('')}</table></section></div>${footer()}</main>`);
+    attachHeader();$('sendBtn').onclick=sendResults;$('downloadBtn').onclick=downloadJSON;
+  }
+  render();setInterval(()=>{const e=$('clockTop');if(e)e.textContent=timeStr(duration());},1000);
+})();
+</script>
+</body>
+</html>
